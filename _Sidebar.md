@@ -1,0 +1,1 @@
+Creación de aplicación en Rails para la creación de un blog de artículos
